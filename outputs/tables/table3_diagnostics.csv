@@ -1,0 +1,9 @@
+"test","detail","statistic","df","p_value","value","status","error_message"
+"Hausman (FE vs RE)","phtest(Country FE, Random Effects)",24.0913312292992,"df=4",7.65773150799878e-05,NA,"OK",NA
+"Wooldridge serial correlation (FE)","pwartest(Country FE)",59.8648305382811,"df1=1; df2=1513",1.84436481577112e-14,NA,"OK",NA
+"Pesaran CD (Country FE)","pcdtest(Country FE, test='cd')",13.4564278584091,NA,2.82234159707646e-41,NA,"OK",NA
+"Pesaran CD (Country + Year FE)","pcdtest(Country + Year FE, test='cd')",8.78207536793302,NA,1.60485487775675e-18,NA,"OK",NA
+"VIF","trade",NA,NA,NA,1.01267787630785,"OK",NA
+"VIF","gdp_pc_growth",NA,NA,NA,1.05408682885449,"OK",NA
+"VIF","inflation",NA,NA,NA,1.01949107895903,"OK",NA
+"VIF","gcf",NA,NA,NA,1.0331825295402,"OK",NA

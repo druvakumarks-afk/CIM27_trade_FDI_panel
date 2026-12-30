@@ -1,0 +1,81 @@
+variable,direction,rank,iso3,country,year,value
+fdi,highest,1,MNG,Mongolia,2011,43.9121127615061
+fdi,highest,2,STP,Sao Tome and Principe,2008,42.0928084101522
+fdi,highest,3,MNE,Montenegro,2009,37.2748764793099
+fdi,highest,4,MNG,Mongolia,2012,34.7559826095308
+fdi,highest,5,COG,"Congo, Rep.",2015,34.4182561027248
+fdi,highest,6,AZE,Azerbaijan,2005,33.7957978256418
+fdi,highest,7,MRT,Mauritania,2005,27.5611123960849
+fdi,highest,8,STP,Sao Tome and Principe,2010,26.6286088078235
+fdi,highest,9,STP,Sao Tome and Principe,2006,26.6263783885012
+fdi,highest,10,MNE,Montenegro,2007,25.453787034117
+fdi,lowest,1,MNG,Mongolia,2016,-37.1726532341221
+fdi,lowest,2,COG,"Congo, Rep.",2018,-29.9439908122266
+fdi,lowest,3,COG,"Congo, Rep.",2020,-17.2921171034228
+fdi,lowest,4,TLS,Timor-Leste,2020,-16.2043859055807
+fdi,lowest,5,COG,"Congo, Rep.",2017,-12.9307359348395
+fdi,lowest,6,MRT,Mauritania,2019,-11.1919887718829
+fdi,lowest,7,COG,"Congo, Rep.",2019,-10.214754646531
+fdi,lowest,8,AGO,Angola,2017,-8.6387131616293
+fdi,lowest,9,SUR,Suriname,2007,-8.40083736509118
+fdi,lowest,10,TLS,Timor-Leste,2019,-7.79433123367083
+trade,highest,1,DJI,Djibouti,2013,347.720317058403
+trade,highest,2,DJI,Djibouti,2019,320.938912914379
+trade,highest,3,DJI,Djibouti,2017,306.365279035429
+trade,highest,4,DJI,Djibouti,2022,302.285409231545
+trade,highest,5,DJI,Djibouti,2018,301.827556162714
+trade,highest,6,DJI,Djibouti,2014,298.564565416795
+trade,highest,7,DJI,Djibouti,2023,285.902043800644
+trade,highest,8,DJI,Djibouti,2015,268.762231943211
+trade,highest,9,DJI,Djibouti,2021,263.477679689405
+trade,highest,10,DJI,Djibouti,2020,223.180794668016
+trade,lowest,1,VEN,"Venezuela, RB",2005,0.0
+trade,lowest,2,VEN,"Venezuela, RB",2006,0.0
+trade,lowest,3,VEN,"Venezuela, RB",2007,0.0
+trade,lowest,4,VEN,"Venezuela, RB",2008,0.0
+trade,lowest,5,VEN,"Venezuela, RB",2009,0.0
+trade,lowest,6,VEN,"Venezuela, RB",2010,0.0
+trade,lowest,7,VEN,"Venezuela, RB",2011,0.0
+trade,lowest,8,CUB,Cuba,2020,15.6829868097474
+trade,lowest,9,BRA,Brazil,2009,22.1059756060333
+trade,lowest,10,ARG,Argentina,2015,22.4862260889792
+inflation,highest,1,VEN,"Venezuela, RB",2018,65374.0820842087
+inflation,highest,2,VEN,"Venezuela, RB",2019,19906.0243150965
+inflation,highest,3,VEN,"Venezuela, RB",2020,2355.14724271515
+inflation,highest,4,VEN,"Venezuela, RB",2021,1588.51314279235
+inflation,highest,5,ZWE,Zimbabwe,2020,557.20181736205
+inflation,highest,6,VEN,"Venezuela, RB",2017,438.117206802154
+inflation,highest,7,VEN,"Venezuela, RB",2023,337.225516894068
+inflation,highest,8,ZWE,Zimbabwe,2019,255.304990757855
+inflation,highest,9,VEN,"Venezuela, RB",2016,254.948534781814
+inflation,highest,10,LBN,Lebanon,2023,221.341644023365
+inflation,lowest,1,LSO,Lesotho,2009,-16.8596910540644
+inflation,lowest,2,DJI,Djibouti,2013,-12.563149225034
+inflation,lowest,3,IRQ,Iraq,2007,-10.0674925768977
+inflation,lowest,4,BLZ,Belize,2006,-7.11376771265013
+inflation,lowest,5,COM,Comoros,2013,-4.29487331536756
+inflation,lowest,6,KIR,Kiribati,2010,-3.89955040651649
+inflation,lowest,7,LBN,Lebanon,2015,-3.74914524799628
+inflation,lowest,8,LCA,St. Lucia,2016,-3.07821765676926
+inflation,lowest,9,KIR,Kiribati,2012,-3.0458629277557
+inflation,lowest,10,ZWE,Zimbabwe,2015,-2.43096842383403
+gcf,highest,1,COG,"Congo, Rep.",2015,76.7823246780685
+gcf,highest,2,COG,"Congo, Rep.",2016,71.266855758205
+gcf,highest,3,TLS,Timor-Leste,2011,70.3349318094574
+gcf,highest,4,BTN,Bhutan,2012,69.4487268866834
+gcf,highest,5,BTN,Bhutan,2011,68.2199911028334
+gcf,highest,6,BTN,Bhutan,2013,64.0143242143309
+gcf,highest,7,BTN,Bhutan,2010,62.9334525245912
+gcf,highest,8,BTN,Bhutan,2005,61.2151499544783
+gcf,highest,9,DJI,Djibouti,2013,61.1964000660538
+gcf,highest,10,COG,"Congo, Rep.",2007,61.0536960552352
+gcf,lowest,1,DJI,Djibouti,2019,-63.1222288206298
+gcf,lowest,2,DJI,Djibouti,2021,-20.4923619875583
+gcf,lowest,3,DJI,Djibouti,2022,-13.4357990900371
+gcf,lowest,4,DJI,Djibouti,2015,-12.6370791165573
+gcf,lowest,5,DJI,Djibouti,2023,-3.18387897926431
+gcf,lowest,6,VEN,"Venezuela, RB",2005,0.0
+gcf,lowest,7,VEN,"Venezuela, RB",2006,0.0
+gcf,lowest,8,VEN,"Venezuela, RB",2007,0.0
+gcf,lowest,9,VEN,"Venezuela, RB",2008,0.0
+gcf,lowest,10,VEN,"Venezuela, RB",2009,0.0

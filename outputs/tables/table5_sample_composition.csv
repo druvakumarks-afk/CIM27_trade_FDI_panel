@@ -1,0 +1,8 @@
+"stage","economies","country_year_rows","economies_list"
+"WDI middle-income sample (LMC + UMC, excl. aggregates)",106,2014,"47 Lower-Middle-Income + 59 Upper-Middle-Income economies"
+"Excluded: zero trade observations 2005-2023 (D06)",9,171,"Dominica (DMA); Grenada (GRD); Jamaica (JAM); St. Lucia (LCA); Myanmar (MMR); Nigeria (NGA); Papua New Guinea (PNG); Tuvalu (TUV); St. Vincent and the Grenadines (VCT)"
+"Analysis sample (panel_analysis.csv)",97,1843,"97 middle-income economies with >=1 year of trade data"
+"Excluded: zero complete-case rows (missing all inflation or gcf)",4,76,"Cuba (CUB); Micronesia, Fed. Sts. (FSM); Marshall Islands (MHL); Turkmenistan (TKM)"
+"Complete-case estimation sample (Pooled, FE, RE, TWFE, Winsorised)",93,1608,"93 middle-income economies with complete observations on all 5 model variables"
+"First-differences sample (h1_first_diff.csv)",93,1515,"Same 93 economies after annual first differencing"
+"Lagged-trade (t-1) sample (h1_robust_checks.csv)",93,1528,"Same 93 economies with non-missing trade in year t-1"
